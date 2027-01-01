@@ -1,0 +1,265 @@
+{
+  "puzzle_id": "final-1",
+  "news_date": "2026-12-29",
+  "grid": [
+    "#B#HOLMES",
+    "#U####C##",
+    "#R##S#D#B",
+    "#R##A#O#U",
+    "#E##N#U#R",
+    "#LUND#G#N",
+    "#L##STACH",
+    "######L#A",
+    "#MCCULLUM"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 2,
+      "answer": "BURRELL",
+      "clue": "Naturalist who built a special tank called a platypusary at Healesville in 1924",
+      "topic": "entertainment",
+      "source": {
+        "title": "A book bound in human skin and a dog that convicted a killer: tell us about Australia’s strangest museum exhibits",
+        "url": "https://www.theguardian.com/culture/2026/dec/30/a-book-bound-in-human-skin-and-a-dog-that-convicted-a-killer-tell-us-about-australias-strangest-museum-exhibits",
+        "published_date": "2026-12-29"
+      },
+      "vis": "B",
+      "level": 3
+    },
+    {
+      "id": "2A",
+      "direction": "across",
+      "row": 1,
+      "col": 4,
+      "answer": "HOLMES",
+      "clue": "Jailed Theranos founder whose lawyers are asking a judge to overturn her 10-year fraud conviction",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Elizabeth Holmes lawyers ask judge to throw out fraud conviction",
+        "url": "https://www.theguardian.com/us-news/2026/dec/29/elizabeth-holmes-lawyers-bid-overturn-conviction",
+        "published_date": "2026-12-29"
+      },
+      "vis": "H",
+      "level": 1
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 1,
+      "col": 7,
+      "answer": "MCDOUGALL",
+      "clue": "Scottish screenwriting legend who penned Just Another Saturday and A Sense of Freedom",
+      "topic": "entertainment",
+      "source": {
+        "title": "Peter McDougall obituary",
+        "url": "https://www.theguardian.com/tv-and-radio/2026/dec/29/peter-mcdougall-obituary",
+        "published_date": "2026-12-29"
+      },
+      "vis": "H",
+      "level": 1
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 3,
+      "col": 5,
+      "answer": "SANDS",
+      "clue": "International lawyer campaigning to make ecocide the fifth recognized international crime",
+      "topic": "other",
+      "source": {
+        "title": "An idea whose time has come: lawyer Philippe Sands on making ecocide the fifth international crime",
+        "url": "https://www.theguardian.com/global-development/2026/dec/29/philippe-sands-interview-international-law-criminalising-ecocide-time-come",
+        "published_date": "2026-12-29"
+      },
+      "vis": "H",
+      "level": 1
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 3,
+      "col": 9,
+      "answer": "BURNHAM",
+      "clue": "UK prime minister who stated Britain cannot support US military strikes against Cuba",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Burnham says UK ‘can’t support’ Trump’s strikes on Cuba as ministers urge de-escalation",
+        "url": "https://www.theguardian.com/politics/2026/dec/29/uk-us-cuba-strike-ed-miliband",
+        "published_date": "2026-12-29"
+      },
+      "vis": "H",
+      "level": 1
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 6,
+      "col": 2,
+      "answer": "LUND",
+      "clue": "Birding expert who identified and studied all 60 bird species in Grand Theft Auto VI",
+      "topic": "entertainment",
+      "source": {
+        "title": "I thought GTA VI would make me a criminal mastermind, not a birdwatcher | Harriet Mogie",
+        "url": "https://www.theguardian.com/games/2026/dec/29/grand-theft-auto-gta-vi-birds-wildlife",
+        "published_date": "2026-12-29"
+      },
+      "vis": "B",
+      "level": 3
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 7,
+      "col": 5,
+      "answer": "STACH",
+      "clue": "Leeds midfielder who scored a late double in their 5-0 victory over Hull",
+      "topic": "sports",
+      "source": {
+        "title": "Leeds march up to fourth with crushing win to end Hull’s unbeaten home run",
+        "url": "https://www.theguardian.com/football/2026/dec/29/hull-leeds-premier-league-match-report",
+        "published_date": "2026-12-29"
+      },
+      "vis": "B",
+      "level": 1
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 9,
+      "col": 2,
+      "answer": "MCCULLUM",
+      "clue": "England men's white-ball coach who co-owns a Chelsea pub subject to police investigation",
+      "topic": "sports",
+      "source": {
+        "title": "Former England cricketer could face charges over sexual assault and drink-spiking allegations",
+        "url": "https://www.theguardian.com/sport/2026/dec/29/former-england-cricketer-could-face-charges-over-sexual-assault-and-drink-spiking-allegations",
+        "published_date": "2026-12-29"
+      },
+      "vis": "B",
+      "level": 1
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "2A",
+          "guess": "HOLMES"
+        },
+        {
+          "word": "3D",
+          "guess": "MCDOUGALL"
+        },
+        {
+          "word": "4D",
+          "guess": "SANDS"
+        },
+        {
+          "word": "7A",
+          "guess": "STACH"
+        },
+        {
+          "word": "8A",
+          "guess": "MCCULLUM"
+        },
+        {
+          "word": "1D",
+          "guess": "BURRELL"
+        },
+        {
+          "word": "5D",
+          "guess": "BURNHAM"
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "2A",
+          "guess": "HOLMES"
+        },
+        {
+          "word": "3D",
+          "guess": "MCDOUGALL"
+        },
+        {
+          "word": "4D",
+          "guess": "SANDS"
+        },
+        {
+          "word": "6A",
+          "guess": "LUND"
+        },
+        {
+          "word": "1D",
+          "guess": "BURRELL"
+        },
+        {
+          "word": "5D",
+          "guess": "BURNHAM"
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "2A",
+          "guess": "HOLMES"
+        },
+        {
+          "word": "3D",
+          "guess": "MCDOUGALL"
+        },
+        {
+          "word": "4D",
+          "guess": "SANDS"
+        },
+        {
+          "word": "5D",
+          "guess": "BURNHAM"
+        },
+        {
+          "word": "8A",
+          "guess": "MCCULLUM"
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    }
+  ],
+  "created_by": "crossword-engine (c) 2027 Daniil Bezmelnitsev"
+}

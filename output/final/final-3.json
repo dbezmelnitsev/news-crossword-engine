@@ -1,0 +1,265 @@
+{
+  "puzzle_id": "final-3",
+  "news_date": "2026-12-31",
+  "grid": [
+    "GOODMAN#T",
+    "####I###O",
+    "BEDINGHAM",
+    "U#R#G#A#P",
+    "R#I#S#S#K",
+    "N#V###F#I",
+    "H#E###O#N",
+    "A#R###R#S",
+    "M##CRODA#"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 1,
+      "col": 1,
+      "answer": "GOODMAN",
+      "clue": "Author of the Booker-longlisted novel Helen of Nowhere.",
+      "topic": "entertainment",
+      "source": {
+        "title": "The Shame by Makenna Goodman review – a profound portrait of a woman’s inner life",
+        "url": "https://www.theguardian.com/books/2026/dec/31/the-shame-by-makenna-goodman-review-a-profound-portrait-of-a-womans-inner-life",
+        "published_date": "2026-12-31"
+      },
+      "vis": "H",
+      "level": 1
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 5,
+      "answer": "MINGS",
+      "clue": "Defender whose challenge on Mac Allister sparked an FA appeal by Unai Emery.",
+      "topic": "sports",
+      "source": {
+        "title": "Aston Villa launch appeal against Tyrone Mings’ red card in Liverpool game",
+        "url": "https://www.theguardian.com/football/2026/dec/31/aston-villa-appeal-tyrone-mings-red-card-liverpool-premier-league",
+        "published_date": "2026-12-31"
+      },
+      "vis": "H",
+      "level": 2
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 1,
+      "col": 9,
+      "answer": "TOMPKINS",
+      "clue": "Former Patagonia CEO who spent millions creating national parks in South America.",
+      "topic": "other",
+      "source": {
+        "title": "She spent 30 years rewilding Patagonia. Can Kris Tompkins save her legacy from a big tech invasion?",
+        "url": "https://www.theguardian.com/global-development/2026/dec/31/rewilded-patagonia-kris-tompkins-doug-national-parks-ai",
+        "published_date": "2026-12-31"
+      },
+      "vis": "H",
+      "level": 1
+    },
+    {
+      "id": "4A",
+      "direction": "across",
+      "row": 3,
+      "col": 1,
+      "answer": "BEDINGHAM",
+      "clue": "Batter who thought his Test career was over before hitting 30 boundaries against England.",
+      "topic": "sports",
+      "source": {
+        "title": "South Africa learn lessons and leave England looking for answers before decider | Daniel Gallan",
+        "url": "https://www.theguardian.com/sport/2026/dec/31/south-africa-learn-lessons-and-leave-england-looking-for-answers-before-decider",
+        "published_date": "2026-12-31"
+      },
+      "vis": "B",
+      "level": 2
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 3,
+      "col": 1,
+      "answer": "BURNHAM",
+      "clue": "Labour leader promising a 60p-a-mile train fare cap under Great British Railways.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Tackling cost of living crisis at heart of plans for 2027, says Burnham",
+        "url": "https://www.theguardian.com/politics/2026/dec/31/cost-of-living-plans-2027-andy-burnham-new-year-message",
+        "published_date": "2026-12-31"
+      },
+      "vis": "H",
+      "level": 2
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 3,
+      "col": 3,
+      "answer": "DRIVER",
+      "clue": "Actress playing police negotiator Sylvia Voxley in The Day.",
+      "topic": "entertainment",
+      "source": {
+        "title": "The Day review – Minnie Driver’s heist thriller is utterly mesmerising … and will leave you agog",
+        "url": "https://www.theguardian.com/tv-and-radio/2026/dec/31/the-day-review-paramount-minnie-driver",
+        "published_date": "2026-12-31"
+      },
+      "vis": "B",
+      "level": 1
+    },
+    {
+      "id": "6D",
+      "direction": "down",
+      "row": 3,
+      "col": 7,
+      "answer": "HASFORD",
+      "clue": "Vietnam veteran and author of The Short-Timers.",
+      "topic": "entertainment",
+      "source": {
+        "title": "Letters reveal feud between Stanley Kubrick and Full Metal Jacket writer",
+        "url": "https://www.theguardian.com/film/2026/dec/31/stanley-kubrick-feud-full-metal-jacket-writer-gustav-hasford-letters",
+        "published_date": "2026-12-31"
+      },
+      "vis": "B",
+      "level": 1
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 9,
+      "col": 4,
+      "answer": "CRODA",
+      "clue": "FTSE 100 firm experiencing a major turnaround that cheered London stock investors.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "FTSE 100 ends the year 10% up despite war and rising interest rates",
+        "url": "https://www.theguardian.com/business/2026/dec/31/ftse-100-shares-up-despite-war-rising-interest-rates",
+        "published_date": "2026-12-31"
+      },
+      "vis": "B",
+      "level": 2
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "2D",
+          "guess": "MINGS"
+        },
+        {
+          "word": "3D",
+          "guess": "TOMPKINS"
+        },
+        {
+          "word": "4A",
+          "guess": "BEDINGHAM"
+        },
+        {
+          "word": "5D",
+          "guess": "DRIVER"
+        },
+        {
+          "word": "4D",
+          "guess": "BURNHAM"
+        },
+        {
+          "word": "6D",
+          "guess": "HASFORD"
+        },
+        {
+          "word": "1A",
+          "guess": ""
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "GOODMAN"
+        },
+        {
+          "word": "2D",
+          "guess": "MINGS"
+        },
+        {
+          "word": "3D",
+          "guess": "TOMPKINS"
+        },
+        {
+          "word": "5D",
+          "guess": "DRIVER"
+        },
+        {
+          "word": "6D",
+          "guess": "HASFORD"
+        },
+        {
+          "word": "4D",
+          "guess": "BURNHAM"
+        },
+        {
+          "word": "4A",
+          "guess": ""
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "2D",
+          "guess": "MINGS"
+        },
+        {
+          "word": "3D",
+          "guess": "TOMPKINS"
+        },
+        {
+          "word": "4D",
+          "guess": "BURNHAM"
+        },
+        {
+          "word": "7A",
+          "guess": "CRODA"
+        },
+        {
+          "word": "6D",
+          "guess": "HASFORD"
+        },
+        {
+          "word": "5D",
+          "guess": "DRIVER"
+        },
+        {
+          "word": "4A",
+          "guess": "BEDINGHAM"
+        },
+        {
+          "word": "1A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    }
+  ],
+  "created_by": "crossword-engine (c) 2027 Daniil Bezmelnitsev"
+}
