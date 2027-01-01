@@ -1,0 +1,265 @@
+{
+  "puzzle_id": "final-2",
+  "news_date": "2026-12-30",
+  "grid": [
+    "M#####Z#L",
+    "A#CAICEDO",
+    "N###N#L#U",
+    "A#C#G#E#G",
+    "T#H#H#N#H",
+    "EFIRA#S#N",
+    "E#E#M#K#A",
+    "S#S###Y#N",
+    "#OATES##E"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 1,
+      "answer": "MANATEES",
+      "clue": "More than 500 of these marine mammals sought refuge in a Florida state park.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Hundreds of manatees take refuge from cold snap in waters of Florida state park",
+        "url": "https://www.theguardian.com/us-news/2026/dec/30/manatees-florida-cold-snap-state-park",
+        "published_date": "2026-12-30"
+      },
+      "vis": "H",
+      "level": 1
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 7,
+      "answer": "ZELENSKY",
+      "clue": "Ukrainian president who reported heavy Russian missile and drone strikes.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Ukraine hit by huge missile and drone attack shortly before start of ceasefire",
+        "url": "https://www.theguardian.com/world/2026/dec/30/ukraine-hit-by-huge-missile-and-drone-attack-on-eve-of-new-year-ceasefire",
+        "published_date": "2026-12-30"
+      },
+      "vis": "B",
+      "level": 1
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 1,
+      "col": 9,
+      "answer": "LOUGHNANE",
+      "clue": "20-year-old jockey who passed AP McCoy's record of 306 calendar-year wins.",
+      "topic": "sports",
+      "source": {
+        "title": "Billy Loughnane blasts past AP McCoy’s riding record with four-timer at Newcastle",
+        "url": "https://www.theguardian.com/sport/2026/dec/30/billy-loughnane-blasts-past-ap-mccoy-riding-record-newcastle-horse-racing",
+        "published_date": "2026-12-30"
+      },
+      "vis": "H",
+      "level": 1
+    },
+    {
+      "id": "4A",
+      "direction": "across",
+      "row": 2,
+      "col": 3,
+      "answer": "CAICEDO",
+      "clue": "Midfielder who scored twice in Chelsea's 4-0 win at Ipswich.",
+      "topic": "sports",
+      "source": {
+        "title": "Moisés Caicedo double sets Chelsea up for dominant win at leaderless Ipswich",
+        "url": "https://www.theguardian.com/football/2026/dec/30/ipswich-chelsea-premier-league-match-report",
+        "published_date": "2026-12-30"
+      },
+      "vis": "H",
+      "level": 1
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 2,
+      "col": 5,
+      "answer": "INGHAM",
+      "clue": "Former Downing Street policy chief who criticised housebuilding targets.",
+      "topic": "other",
+      "source": {
+        "title": "Burnham ‘downgrading aspirations’ on housebuilding, says former Starmer policy chief",
+        "url": "https://www.theguardian.com/society/2026/dec/30/andy-burnham-housebuilding-pledge-stuart-ingham",
+        "published_date": "2026-12-30"
+      },
+      "vis": "B",
+      "level": 1
+    },
+    {
+      "id": "6D",
+      "direction": "down",
+      "row": 4,
+      "col": 3,
+      "answer": "CHIESA",
+      "clue": "Substitute who sparked Liverpool's 5-2 fightback with his first touch.",
+      "topic": "sports",
+      "source": {
+        "title": "Liverpool show no mercy with five-goal fightback as Mings red costs Aston Villa",
+        "url": "https://www.theguardian.com/football/2026/dec/30/aston-villa-liverpool-premier-league-match-report",
+        "published_date": "2026-12-30"
+      },
+      "vis": "B",
+      "level": 1
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 6,
+      "col": 1,
+      "answer": "EFIRA",
+      "clue": "French-Belgian actor starring in the three-hour drama All of a Sudden.",
+      "topic": "entertainment",
+      "source": {
+        "title": "‘I like taking risks. I’m not scared at all’: Virginie Efira on sex scenes, insecurity and learning Japanese",
+        "url": "https://www.theguardian.com/film/2026/dec/30/i-like-taking-risks-im-not-scared-at-all-virginie-efira-on-sex-scenes-insecurity-and-learning-japanese",
+        "published_date": "2026-12-30"
+      },
+      "vis": "H",
+      "level": 1
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 9,
+      "col": 2,
+      "answer": "OATES",
+      "clue": "Author who apologised to Seth Rogen's mother after posting criticism on X.",
+      "topic": "entertainment",
+      "source": {
+        "title": "Joyce Carol Oates apologises to Seth Rogen’s mother after calling actor ‘thoroughly unattractive’",
+        "url": "https://www.theguardian.com/film/2026/dec/30/joyce-carol-oates-apology-seth-rogen-mother-the-invite",
+        "published_date": "2026-12-30"
+      },
+      "vis": "H",
+      "level": 1
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "MANATEES"
+        },
+        {
+          "word": "3D",
+          "guess": "LOUGHNANE"
+        },
+        {
+          "word": "4A",
+          "guess": "CAICEDO"
+        },
+        {
+          "word": "6D",
+          "guess": "CHIESA"
+        },
+        {
+          "word": "8A",
+          "guess": "OATES"
+        },
+        {
+          "word": "2D",
+          "guess": "ZELENSKY"
+        },
+        {
+          "word": "5D",
+          "guess": ""
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "MANATEES"
+        },
+        {
+          "word": "7A",
+          "guess": "EFIRA"
+        },
+        {
+          "word": "8A",
+          "guess": "OATES"
+        },
+        {
+          "word": "3D",
+          "guess": "LOUGHNANE"
+        },
+        {
+          "word": "4A",
+          "guess": "CAICEDO"
+        },
+        {
+          "word": "2D",
+          "guess": "ZELENSKY"
+        },
+        {
+          "word": "5D",
+          "guess": ""
+        },
+        {
+          "word": "6D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "MANATEES"
+        },
+        {
+          "word": "3D",
+          "guess": "LOUGHNANE"
+        },
+        {
+          "word": "4A",
+          "guess": "CAICEDO"
+        },
+        {
+          "word": "8A",
+          "guess": "OATES"
+        },
+        {
+          "word": "2D",
+          "guess": "ZELENSKY"
+        },
+        {
+          "word": "6D",
+          "guess": "CHIESA"
+        },
+        {
+          "word": "7A",
+          "guess": "EFIRA"
+        },
+        {
+          "word": "5D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    }
+  ],
+  "created_by": "crossword-engine (c) 2027 Daniil Bezmelnitsev"
+}

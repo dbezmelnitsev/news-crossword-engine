@@ -1,0 +1,265 @@
+{
+  "puzzle_id": "final-3",
+  "news_date": "2026-12-31",
+  "grid": [
+    "GREAVES#P",
+    "O#####T#A",
+    "O#####I#O",
+    "D##LYON#L",
+    "M##A##G#E",
+    "A##W####T",
+    "N#CALVERT",
+    "###N####A",
+    "GROIZARD#"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 1,
+      "col": 1,
+      "answer": "GREAVES",
+      "clue": "Dart player shines at PDC World Championship",
+      "topic": "sports",
+      "source": {
+        "title": "‘I don’t feel any different’: Beau Greaves on becoming a female darts trailblazer",
+        "url": "https://www.theguardian.com/sport/2026/dec/31/beau-greaves-on-becoming-female-darts-trailblazer",
+        "published_date": "2026-12-31"
+      },
+      "vis": "H",
+      "level": 1
+    },
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 1,
+      "answer": "GOODMAN",
+      "clue": "Author of a profound novel about an inner life",
+      "topic": "entertainment",
+      "source": {
+        "title": "The Shame by Makenna Goodman review – a profound portrait of a woman’s inner life",
+        "url": "https://www.theguardian.com/books/2026/dec/31/the-shame-by-makenna-goodman-review-a-profound-portrait-of-a-womans-inner-life",
+        "published_date": "2026-12-31"
+      },
+      "vis": "H",
+      "level": 1
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 7,
+      "answer": "STING",
+      "clue": "Gordon Sumner read a hit-writing book as a kid",
+      "topic": "entertainment",
+      "source": {
+        "title": "Mitch Murray obituary",
+        "url": "https://www.theguardian.com/music/2026/dec/31/mitch-murray-obituary",
+        "published_date": "2026-12-31"
+      },
+      "vis": "B",
+      "level": 3
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 1,
+      "col": 9,
+      "answer": "PAOLETTA",
+      "clue": "Pro-Trump panel chair scheduled New Year's Eve session",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Panel approves Trump’s Washington DC park renovation despite widespread local opposition",
+        "url": "https://www.theguardian.com/us-news/2026/dec/31/trump-golf-course-washington-dc-park-hearing",
+        "published_date": "2026-12-31"
+      },
+      "vis": "B",
+      "level": 3
+    },
+    {
+      "id": "4A",
+      "direction": "across",
+      "row": 4,
+      "col": 4,
+      "answer": "LYON",
+      "clue": "Veteran spinner set for India tour",
+      "topic": "sports",
+      "source": {
+        "title": "Nathan Lyon ‘in the plans’ to tour India as Australia coach pleads for Smith to play on",
+        "url": "https://www.theguardian.com/sport/2026/dec/31/australia-test-squad-india-tour-nathan-lyon-smith-mcdonald",
+        "published_date": "2026-12-31"
+      },
+      "vis": "H",
+      "level": 2
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 4,
+      "col": 4,
+      "answer": "LAWANI",
+      "clue": "Nurse and professor released from ICE custody",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Beloved nurse and professor released after spending three months in ICE custody",
+        "url": "https://www.theguardian.com/us-news/2026/dec/31/ann-lawani-nurse-released-immigration-detention",
+        "published_date": "2026-12-31"
+      },
+      "vis": "B",
+      "level": 1
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 7,
+      "col": 3,
+      "answer": "CALVERT",
+      "clue": "Leeds striker finds a scoring flow state",
+      "topic": "sports",
+      "source": {
+        "title": "Dominic Calvert-Lewin finds his ‘flow state’ to continue Leeds renaissance",
+        "url": "https://www.theguardian.com/football/2026/dec/31/dominic-calvert-lewin-id-like-everyone-on-the-planet-to-feel-the-way-im-feeling-now",
+        "published_date": "2026-12-31"
+      },
+      "vis": "H",
+      "level": 2
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 9,
+      "col": 1,
+      "answer": "GROIZARD",
+      "clue": "Former Spanish secretary of state for energy discusses solar installation",
+      "topic": "other",
+      "source": {
+        "title": "Sunny side up: Spain goes all out for solar as it keeps electricity prices low",
+        "url": "https://www.theguardian.com/environment/2026/dec/31/spain-goes-all-out-for-solar-as-it-keeps-electricity-prices-low",
+        "published_date": "2026-12-31"
+      },
+      "vis": "B",
+      "level": 3
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "4A",
+          "guess": "LYON"
+        },
+        {
+          "word": "1A",
+          "guess": "GREAVES"
+        },
+        {
+          "word": "2D",
+          "guess": "STING"
+        },
+        {
+          "word": "5A",
+          "guess": "CALVERT"
+        },
+        {
+          "word": "1D",
+          "guess": "GOODMAN"
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 5
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "2D",
+          "guess": "STING"
+        },
+        {
+          "word": "1A",
+          "guess": "GREAVES"
+        },
+        {
+          "word": "1D",
+          "guess": "GOODMAN"
+        },
+        {
+          "word": "4A",
+          "guess": "LYON"
+        },
+        {
+          "word": "5A",
+          "guess": "CALVERT"
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "3D",
+          "guess": "PAOLETTA"
+        },
+        {
+          "word": "4D",
+          "guess": "LAWANI"
+        },
+        {
+          "word": "4A",
+          "guess": "LYON"
+        },
+        {
+          "word": "1A",
+          "guess": "GREAVES"
+        },
+        {
+          "word": "5A",
+          "guess": "CALVERT"
+        },
+        {
+          "word": "1D",
+          "guess": "GOODMAN"
+        },
+        {
+          "word": "2D",
+          "guess": "STING"
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    }
+  ],
+  "created_by": "crossword-engine (c) 2027 Daniil Bezmelnitsev"
+}
