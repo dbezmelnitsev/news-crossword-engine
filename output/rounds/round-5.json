@@ -1,0 +1,257 @@
+{
+  "puzzle_id": "round-5",
+  "news_date": "2026-12-18",
+  "grid": [
+    "########G",
+    "BAVUMA##A",
+    "U###C#N#B",
+    "J###C#A#R",
+    "O#B#A#N#I",
+    "L#A#I#D#E",
+    "D#KENDALL",
+    "##E######",
+    "BARBIERI#"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 9,
+      "answer": "GABRIEL",
+      "clue": "Teenager leaving Manchester United academy for Real Madrid",
+      "topic": "sports",
+      "source": {
+        "title": "Premier League news: Pochettino denies United must spend big and backs Rashford",
+        "url": "https://www.theguardian.com/football/2026/dec/18/premier-league-news-manchester-united-city",
+        "published_date": "2026-12-18"
+      },
+      "vis": "B",
+      "level": 1
+    },
+    {
+      "id": "2A",
+      "direction": "across",
+      "row": 2,
+      "col": 1,
+      "answer": "BAVUMA",
+      "clue": "South Africa captain dismissed by Baker in first Test",
+      "topic": "sports",
+      "source": {
+        "title": "South Africa admit they were ‘well and truly outplayed’ by Baker and England",
+        "url": "https://www.theguardian.com/sport/2026/dec/18/cricket-first-test-day-two-south-africa-admit-they-were-well-and-truly-outplayed-by-baker-and-england",
+        "published_date": "2026-12-18"
+      },
+      "vis": "B",
+      "level": 1
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 2,
+      "col": 1,
+      "answer": "BUJOLD",
+      "clue": "Actor nominated for an Oscar for playing Anne Boleyn who died at 84",
+      "topic": "entertainment",
+      "source": {
+        "title": "Geneviève Bujold, star of Anne of the Thousand Days and Coma, dies aged 84",
+        "url": "https://www.theguardian.com/film/2026/dec/18/genevieve-bujold-dead",
+        "published_date": "2026-12-18"
+      },
+      "vis": "H",
+      "level": 1
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 2,
+      "col": 5,
+      "answer": "MCCAIN",
+      "clue": "Museum curator who identified distinct new shrew species in Colorado",
+      "topic": "other",
+      "source": {
+        "title": "Scientists discover first new land mammal in the US for 88 years",
+        "url": "https://www.theguardian.com/environment/2026/dec/18/new-shrew-species-discovered",
+        "published_date": "2026-12-18"
+      },
+      "vis": "B",
+      "level": 2
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 3,
+      "col": 7,
+      "answer": "NANDA",
+      "clue": "Mechanistic interpretability specialist joining risk-evaluation firm Metr",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Leading Google AI researcher resigns, warning of ‘AI Chernobyl’ and calling for slowdown",
+        "url": "https://www.theguardian.com/technology/2026/dec/18/google-ai-researcher-resigns-slowdown",
+        "published_date": "2026-12-18"
+      },
+      "vis": "B",
+      "level": 2
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 5,
+      "col": 3,
+      "answer": "BAKER",
+      "clue": "Young English fast bowler who took three wickets after landing a £2m IPL deal",
+      "topic": "sports",
+      "source": {
+        "title": "South Africa admit they were ‘well and truly outplayed’ by Baker and England",
+        "url": "https://www.theguardian.com/sport/2026/dec/18/cricket-first-test-day-two-south-africa-admit-they-were-well-and-truly-outplayed-by-baker-and-england",
+        "published_date": "2026-12-18"
+      },
+      "vis": "H",
+      "level": 1
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 7,
+      "col": 3,
+      "answer": "KENDALL",
+      "clue": "Former air force secretary who lost security clearance after Boeing 747 leak claim",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Eleven former officials sue Trump administration for revoking security clearances",
+        "url": "https://www.theguardian.com/us-news/2026/dec/18/trump-administration-security-clearances-lawsuit",
+        "published_date": "2026-12-18"
+      },
+      "vis": "B",
+      "level": 2
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 9,
+      "col": 1,
+      "answer": "BARBIERI",
+      "clue": "Guardian advice columnist whose article on bad news delivery prompted reader letters",
+      "topic": "other",
+      "source": {
+        "title": "Good delivery of bad news from doctors is hard, but essential | Letters",
+        "url": "https://www.theguardian.com/society/2026/dec/18/good-delivery-of-bad-news-from-doctors-is-hard-but-essential",
+        "published_date": "2026-12-18"
+      },
+      "vis": "B",
+      "level": 2
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "GABRIEL"
+        },
+        {
+          "word": "2A",
+          "guess": "BAVUMA"
+        },
+        {
+          "word": "2D",
+          "guess": "BUJOLD"
+        },
+        {
+          "word": "5D",
+          "guess": "BAKER"
+        },
+        {
+          "word": "7A",
+          "guess": "MARIELLA"
+        },
+        {
+          "word": "6A",
+          "guess": "KENDALL"
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "2D",
+          "guess": "BUJOLD"
+        },
+        {
+          "word": "2A",
+          "guess": "BAVUMA"
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        },
+        {
+          "word": "5D",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 2
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "4D",
+          "guess": "NANDA"
+        },
+        {
+          "word": "6A",
+          "guess": "KENDALL"
+        },
+        {
+          "word": "2D",
+          "guess": "BUJOLD"
+        },
+        {
+          "word": "2A",
+          "guess": "BAVUMA"
+        },
+        {
+          "word": "7A",
+          "guess": "ANNALISA"
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "5D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 4
+    }
+  ],
+  "created_by": "crossword-engine (c) 2027 Daniil Bezmelnitsev"
+}

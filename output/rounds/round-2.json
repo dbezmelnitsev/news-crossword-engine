@@ -1,0 +1,265 @@
+{
+  "puzzle_id": "round-2",
+  "news_date": "2026-12-15",
+  "grid": [
+    "####GREEN",
+    "D##P##K##",
+    "I#PERRINS",
+    "A##L##T#H",
+    "LAPID#I#E",
+    "L##C##K#D",
+    "O##O##E#E",
+    "#TATUM##U",
+    "########R"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 1,
+      "col": 5,
+      "answer": "GREEN",
+      "clue": "Documentary-maker whose film about trees premiered with a live orchestral score.",
+      "topic": "entertainment",
+      "source": {
+        "title": "Trees: In Six Parts review – Caroline Shaw’s striking soundtrack surges, circles and entwines Sam Green’s documentary",
+        "url": "https://www.theguardian.com/music/2026/dec/15/trees-in-six-parts-review-caroline-shaw-barbican-sam-green",
+        "published_date": "2026-12-15"
+      },
+      "vis": "B",
+      "level": 2
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 7,
+      "answer": "EKITIKE",
+      "clue": "Liverpool forward whose return from an achilles injury has been delayed.",
+      "topic": "sports",
+      "source": {
+        "title": "Ekitiké’s Liverpool return delayed as Iraola rules out January stopgap signing",
+        "url": "https://www.theguardian.com/football/2026/dec/15/hugo-ekitike-achilles-injury-rehab-liverpool-andoni-iraola",
+        "published_date": "2026-12-15"
+      },
+      "vis": "B",
+      "level": 1
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 2,
+      "col": 1,
+      "answer": "DIALLO",
+      "clue": "Fifa presidential candidate demanding neutrality from the electoral commission.",
+      "topic": "sports",
+      "source": {
+        "title": "Diallo asks for Fifa electoral commission chair to step down over neutrality worries",
+        "url": "https://www.theguardian.com/football/2026/dec/15/diallo-asks-for-fifa-electoral-commission-chair-to-step-down-amid-neutrality-worries",
+        "published_date": "2026-12-15"
+      },
+      "vis": "H",
+      "level": 1
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 2,
+      "col": 4,
+      "answer": "PELICOT",
+      "clue": "Abuse survivor who met fellow campaigner Joanne Young in Paris.",
+      "topic": "other",
+      "source": {
+        "title": "‘She gave me the confidence to stand up and be strong’: Gisèle Pelicot and Joanne Young meet for first time",
+        "url": "https://www.theguardian.com/society/2026/dec/14/gisele-pelicot-joanne-young-meet-first-time",
+        "published_date": "2026-12-15"
+      },
+      "vis": "H",
+      "level": 2
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 3,
+      "col": 3,
+      "answer": "PERRINS",
+      "clue": "Leading ornithologist and former Warden of the Swans who has died aged 91.",
+      "topic": "other",
+      "source": {
+        "title": "Christopher Perrins obituary",
+        "url": "https://www.theguardian.com/environment/2026/dec/15/christopher-perrins-obituary",
+        "published_date": "2026-12-15"
+      },
+      "vis": "H",
+      "level": 1
+    },
+    {
+      "id": "6D",
+      "direction": "down",
+      "row": 3,
+      "col": 9,
+      "answer": "SHEDEUR",
+      "clue": "Quarterback son praised by Deion Sanders after leading Cleveland to victory.",
+      "topic": "sports",
+      "source": {
+        "title": "Deion Sanders says critics tried to paint son Shedeur as a ‘dumb Negro’ before NFL draft",
+        "url": "https://www.theguardian.com/sport/2026/dec/15/deion-sanders-shedeur-critics-nfl-draft-cleveland-browns",
+        "published_date": "2026-12-15"
+      },
+      "vis": "H",
+      "level": 1
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 5,
+      "col": 1,
+      "answer": "LAPID",
+      "clue": "New Israeli foreign minister who promised to crack down on extremist settlers.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "New Israeli foreign minister promises to crack down on settler violence",
+        "url": "https://www.theguardian.com/world/2026/dec/15/new-israeli-foreign-minister-settler-violence-west-bank-shame",
+        "published_date": "2026-12-15"
+      },
+      "vis": "B",
+      "level": 2
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 8,
+      "col": 2,
+      "answer": "TATUM",
+      "clue": "Actor who plays the mutant Gambit with a Cajun accent in Doomsday.",
+      "topic": "entertainment",
+      "source": {
+        "title": "Avengers: Doomsday review – collapse of the multiverse as Marvel hits the skids",
+        "url": "https://www.theguardian.com/film/2026/dec/15/avengers-doomsday-review-marvel-movie-x-men-fantastic-four-doctor-doom",
+        "published_date": "2026-12-15"
+      },
+      "vis": "B",
+      "level": 2
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "3D",
+          "guess": "DIALLO"
+        },
+        {
+          "word": "4D",
+          "guess": "PELICOT"
+        },
+        {
+          "word": "5A",
+          "guess": "PERRINS"
+        },
+        {
+          "word": "6D",
+          "guess": "SHEDEUR"
+        },
+        {
+          "word": "8A",
+          "guess": "TATUM"
+        },
+        {
+          "word": "1A",
+          "guess": "GREEN"
+        },
+        {
+          "word": "2D",
+          "guess": "EKITIKE"
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "GREEN"
+        },
+        {
+          "word": "2D",
+          "guess": "EKITIKE"
+        },
+        {
+          "word": "3D",
+          "guess": "DIALLO"
+        },
+        {
+          "word": "4D",
+          "guess": "PELICOT"
+        },
+        {
+          "word": "5A",
+          "guess": "PERRINS"
+        },
+        {
+          "word": "6D",
+          "guess": "SHEDEUR"
+        },
+        {
+          "word": "8A",
+          "guess": "TATUM"
+        },
+        {
+          "word": "7A",
+          "guess": "LEVIN"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "7A",
+          "guess": "LAPID"
+        },
+        {
+          "word": "1A",
+          "guess": "GREEN"
+        },
+        {
+          "word": "2D",
+          "guess": "EKITIKE"
+        },
+        {
+          "word": "3D",
+          "guess": "DIALLO"
+        },
+        {
+          "word": "4D",
+          "guess": "PELICOT"
+        },
+        {
+          "word": "5A",
+          "guess": "PERRINS"
+        },
+        {
+          "word": "6D",
+          "guess": "SHEDEUR"
+        },
+        {
+          "word": "8A",
+          "guess": "TATUM"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 8
+    }
+  ],
+  "created_by": "crossword-engine (c) 2027 Daniil Bezmelnitsev"
+}

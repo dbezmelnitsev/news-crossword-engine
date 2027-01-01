@@ -1,0 +1,265 @@
+{
+  "puzzle_id": "round-4",
+  "news_date": "2026-12-17",
+  "grid": [
+    "###EILISH",
+    "#####U###",
+    "S#N##T##B",
+    "I#O##N##R",
+    "MARSEILLE",
+    "A#T##C##N",
+    "K#JACKSON",
+    "A#E#####E",
+    "N##WENGER"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 1,
+      "col": 4,
+      "answer": "EILISH",
+      "clue": "Pop star who spoke out against ICE at the Grammys.",
+      "topic": "entertainment",
+      "source": {
+        "title": "Neutrality is a cop-out: why 2026 was the year for politically aware pop music",
+        "url": "https://www.theguardian.com/music/2026/dec/17/2026-politics-pop-music",
+        "published_date": "2026-12-17"
+      },
+      "vis": "B",
+      "level": 1
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 6,
+      "answer": "LUTNICK",
+      "clue": "US Commerce Secretary questioned by senators over Nvidia chips.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "US commerce secretary faces furious bipartisan grilling over Nvidia chips in China",
+        "url": "https://www.theguardian.com/us-news/2026/dec/17/howard-lutnick-senate-questioning-family-ties-nvidia",
+        "published_date": "2026-12-17"
+      },
+      "vis": "B",
+      "level": 1
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 3,
+      "col": 1,
+      "answer": "SIMAKAN",
+      "clue": "Al-Nassr defender targeted by Manchester United.",
+      "topic": "sports",
+      "source": {
+        "title": "Manchester United target Al-Nassr’s £45m centre-back Mohamed Simakan",
+        "url": "https://www.theguardian.com/football/2026/dec/17/manchester-united-target-al-nassr-mohamed-simakan-transfer",
+        "published_date": "2026-12-17"
+      },
+      "vis": "H",
+      "level": 1
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 3,
+      "col": 3,
+      "answer": "NORTJE",
+      "clue": "South Africa bowler who took six wickets against England.",
+      "topic": "sports",
+      "source": {
+        "title": "Asa Tribe ‘enjoying every minute’ of remarkable England debut in South Africa",
+        "url": "https://www.theguardian.com/sport/2026/dec/17/tribe-enjoying-every-minute-of-remarkable-england-debut-against-south-africa",
+        "published_date": "2026-12-17"
+      },
+      "vis": "B",
+      "level": 1
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 3,
+      "col": 9,
+      "answer": "BRENNER",
+      "clue": "Acting FDA commissioner questioned by staff over vaccine stance.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "‘We’ve lost honor’: acting FDA head grilled by staff on vaccines and peptides",
+        "url": "https://www.theguardian.com/us-news/2026/dec/17/sara-brenner-fda-vaccines-measles-staff-meeting",
+        "published_date": "2026-12-17"
+      },
+      "vis": "B",
+      "level": 1
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 5,
+      "col": 1,
+      "answer": "MARSEILLE",
+      "clue": "French Mediterranean port city praised for its gentle winter sunshine.",
+      "topic": "other",
+      "source": {
+        "title": "Brilliant light, seafood platters and mimosas: why I love Marseille in winter",
+        "url": "https://www.theguardian.com/travel/2026/dec/17/why-i-love-marseille-in-winter-france-city-break",
+        "published_date": "2026-12-17"
+      },
+      "vis": "H",
+      "level": 1
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 7,
+      "col": 3,
+      "answer": "JACKSON",
+      "clue": "Former Camden CIO and LGfL chief executive who died aged 58.",
+      "topic": "other",
+      "source": {
+        "title": "John Jackson obituary",
+        "url": "https://www.theguardian.com/education/2026/dec/17/john-jackson-obituary",
+        "published_date": "2026-12-17"
+      },
+      "vis": "H",
+      "level": 1
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 9,
+      "col": 4,
+      "answer": "WENGER",
+      "clue": "Fifa official staying on despite criticising Infantino's plans.",
+      "topic": "sports",
+      "source": {
+        "title": "Wenger to ignore break clause and stay at Fifa after criticising Infantino plan",
+        "url": "https://www.theguardian.com/football/2026/dec/17/arsene-wenger-to-stay-at-fifa-break-clause-contract-gianni-infantino",
+        "published_date": "2026-12-17"
+      },
+      "vis": "H",
+      "level": 1
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "3D",
+          "guess": "SIMAKAN"
+        },
+        {
+          "word": "4D",
+          "guess": "NORTJE"
+        },
+        {
+          "word": "6A",
+          "guess": "MARSEILLE"
+        },
+        {
+          "word": "8A",
+          "guess": "WENGER"
+        },
+        {
+          "word": "7A",
+          "guess": "JACKSON"
+        },
+        {
+          "word": "2D",
+          "guess": "LUTNICK"
+        },
+        {
+          "word": "1A",
+          "guess": ""
+        },
+        {
+          "word": "5D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "BILLIE"
+        },
+        {
+          "word": "3D",
+          "guess": "SIMAKAN"
+        },
+        {
+          "word": "4D",
+          "guess": "NORTJE"
+        },
+        {
+          "word": "6A",
+          "guess": "MARSEILLE"
+        },
+        {
+          "word": "7A",
+          "guess": "JACKSON"
+        },
+        {
+          "word": "8A",
+          "guess": "WENGER"
+        },
+        {
+          "word": "2D",
+          "guess": "LUTNICK"
+        },
+        {
+          "word": "5D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "2D",
+          "guess": "LUTNICK"
+        },
+        {
+          "word": "3D",
+          "guess": "SIMAKAN"
+        },
+        {
+          "word": "4D",
+          "guess": "NORTJE"
+        },
+        {
+          "word": "5D",
+          "guess": "BRENNER"
+        },
+        {
+          "word": "6A",
+          "guess": "MARSEILLE"
+        },
+        {
+          "word": "8A",
+          "guess": "WENGER"
+        },
+        {
+          "word": "7A",
+          "guess": "JACKSON"
+        },
+        {
+          "word": "1A",
+          "guess": "BILLIE"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    }
+  ],
+  "created_by": "crossword-engine (c) 2027 Daniil Bezmelnitsev"
+}

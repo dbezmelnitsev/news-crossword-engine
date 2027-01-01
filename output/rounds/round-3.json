@@ -1,0 +1,261 @@
+{
+  "puzzle_id": "round-3",
+  "news_date": "2026-12-16",
+  "grid": [
+    "#MITCHLEY",
+    "#######I#",
+    "F#ROGERS#",
+    "L######E#",
+    "E##ASLAN#",
+    "M###E##K#",
+    "I#CAMERON",
+    "N###I##T#",
+    "GATISS###"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 1,
+      "col": 2,
+      "answer": "MITCHLEY",
+      "clue": "Flamboyant botany lecturer who co-founded the Botanical University Challenge.",
+      "topic": "other",
+      "source": {
+        "title": "Jonathan Mitchley obituary",
+        "url": "https://www.theguardian.com/environment/2026/dec/16/jonathan-mitchley-obituary",
+        "published_date": "2026-12-16"
+      },
+      "vis": "H",
+      "level": 2
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 8,
+      "answer": "EISENKOT",
+      "clue": "Prime minister ordering an investigation after peacekeepers were inadvertently struck in Syria.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Israel ‘inadvertently’ kills four UN peacekeepers in strike in southern Syria",
+        "url": "https://www.theguardian.com/world/2026/dec/16/israel-kills-two-un-peacekeepers-southern-syria",
+        "published_date": "2026-12-16"
+      },
+      "vis": "B",
+      "level": 2
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 3,
+      "col": 1,
+      "answer": "FLEMING",
+      "clue": "Former IPL coach making his red-ball debut in charge of England.",
+      "topic": "sports",
+      "source": {
+        "title": "Peak South Africa pose daunting test for Fleming’s red-ball coaching bow with England",
+        "url": "https://www.theguardian.com/sport/2026/dec/16/peak-south-africa-stephen-fleming-england-first-test",
+        "published_date": "2026-12-16"
+      },
+      "vis": "B",
+      "level": 2
+    },
+    {
+      "id": "4A",
+      "direction": "across",
+      "row": 3,
+      "col": 3,
+      "answer": "ROGERS",
+      "clue": "Canadian spy chief highlighting foreign interference and attack networks in an annual speech.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Canada spy chief says Iran probably behind attacks on synagogues and US consulate",
+        "url": "https://www.theguardian.com/world/2026/dec/16/canada-spy-chief-iran-russia-china",
+        "published_date": "2026-12-16"
+      },
+      "vis": "B",
+      "level": 2
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 5,
+      "col": 4,
+      "answer": "ASLAN",
+      "clue": "Pre-eminent Jesus lion voiced by Meryl Streep in a upcoming Narnia film.",
+      "topic": "entertainment",
+      "source": {
+        "title": "The lion, the witch and the Woodbines: why does Meryl Streep’s Aslan sound like she’s on 60 a day?",
+        "url": "https://www.theguardian.com/film/2026/dec/16/the-magicians-nephew-meryl-streep-voice-aslan-lion-the-witch-and-the-wardobe",
+        "published_date": "2026-12-16"
+      },
+      "vis": "H",
+      "level": 2
+    },
+    {
+      "id": "6D",
+      "direction": "down",
+      "row": 5,
+      "col": 5,
+      "answer": "SEMIS",
+      "clue": "Stage of the Carabao Cup reached by Liverpool after a vibrant win.",
+      "topic": "sports",
+      "source": {
+        "title": "Muñoz at the double as Liverpool sweep aside Bournemouth to reach Carabao Cup semis",
+        "url": "https://www.theguardian.com/football/2026/dec/16/liverpool-bournemouth-carabao-cup-quarter-final-match-report",
+        "published_date": "2026-12-16"
+      },
+      "vis": "H",
+      "level": 2
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 7,
+      "col": 3,
+      "answer": "CAMERON",
+      "clue": "Project coordinator leading the development of 100 new AI-related terms in sign language.",
+      "topic": "other",
+      "source": {
+        "title": "‘Deepfake’ and ‘AI slop’ among new terms added to British Sign Language",
+        "url": "https://www.theguardian.com/society/2026/dec/16/deepfake-ai-slop-new-terms-british-sign-language",
+        "published_date": "2026-12-16"
+      },
+      "vis": "B",
+      "level": 3
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 9,
+      "col": 1,
+      "answer": "GATISS",
+      "clue": "Actor and writer returning as a sleuthing bookseller in a post-war Christmas special.",
+      "topic": "entertainment",
+      "source": {
+        "title": "Bookish: The Crown of Destiny review – silly crime-solving fun with crypts, codes … and a fatal crossword feud",
+        "url": "https://www.theguardian.com/tv-and-radio/2026/dec/16/bookish-the-crown-of-destiny-review-mark-gatiss",
+        "published_date": "2026-12-16"
+      },
+      "vis": "B",
+      "level": 2
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "3D",
+          "guess": "FLEMING"
+        },
+        {
+          "word": "5A",
+          "guess": "ASLAN"
+        },
+        {
+          "word": "6D",
+          "guess": "SEMIS"
+        },
+        {
+          "word": "8A",
+          "guess": "GATISS"
+        },
+        {
+          "word": "1A",
+          "guess": ""
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "4A",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 4
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "5A",
+          "guess": "ASLAN"
+        },
+        {
+          "word": "8A",
+          "guess": "GATISS"
+        },
+        {
+          "word": "3D",
+          "guess": "FLEMING"
+        },
+        {
+          "word": "6D",
+          "guess": "SEMIS"
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "1A",
+          "guess": ""
+        },
+        {
+          "word": "4A",
+          "guess": ""
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 4
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "2D",
+          "guess": "EISENKOT"
+        },
+        {
+          "word": "3D",
+          "guess": "FLEMING"
+        },
+        {
+          "word": "4A",
+          "guess": "ROGERS"
+        },
+        {
+          "word": "5A",
+          "guess": "ASLAN"
+        },
+        {
+          "word": "6D",
+          "guess": "SEMIS"
+        },
+        {
+          "word": "8A",
+          "guess": "GATISS"
+        },
+        {
+          "word": "1A",
+          "guess": ""
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    }
+  ],
+  "created_by": "crossword-engine (c) 2027 Daniil Bezmelnitsev"
+}

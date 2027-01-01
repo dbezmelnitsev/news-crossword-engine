@@ -1,0 +1,265 @@
+{
+  "puzzle_id": "round-1",
+  "news_date": "2026-12-14",
+  "grid": [
+    "JAKIROVIC",
+    "O#N#A####",
+    "H#I#O#A#V",
+    "A#G#N#L#A",
+    "R#H#I#H#S",
+    "##T##ZEUS",
+    "##O###L#E",
+    "PANDORO#U",
+    "######U#R"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 1,
+      "col": 1,
+      "answer": "JAKIROVIC",
+      "clue": "Sergej who manages the Hull City team overperforming in the Premier League.",
+      "topic": "sports",
+      "source": {
+        "title": "Hull accept Tottenham’s festive gifts to climb into top six after Kinsky clanger",
+        "url": "https://www.theguardian.com/football/2026/dec/14/hull-tottenham-premier-league-match-report",
+        "published_date": "2026-12-14"
+      },
+      "vis": "B",
+      "level": 2
+    },
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 1,
+      "answer": "JOHAR",
+      "clue": "Karan who directed the Bollywood blockbuster Kabhi Khushi Kabhie Gham.",
+      "topic": "entertainment",
+      "source": {
+        "title": "‘Glamour, grandeur, glory. We wanted it all’: Karan Johar on Bollywood blockbuster Kabhi Khushi Kabhie Gham at 25",
+        "url": "https://www.theguardian.com/film/2026/dec/14/kabhi-khushi-kabhie-gham-at-25-karan-johar-bollywood-blockbuster-",
+        "published_date": "2026-12-14"
+      },
+      "vis": "H",
+      "level": 1
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 3,
+      "answer": "KNIGHTON",
+      "clue": "Sir Rich who outlined new military war plans for the UK and Nato.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "UK prepares new war plan in event of Russian attack",
+        "url": "https://www.theguardian.com/politics/2026/dec/14/uk-has-new-plans-to-defend-uk-and-nato-from-russian-attack-defence-chief-says",
+        "published_date": "2026-12-14"
+      },
+      "vis": "B",
+      "level": 1
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 1,
+      "col": 5,
+      "answer": "RAONI",
+      "clue": "Revered Indigenous chief Metuktire who passed away in Brazil.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Revered Indigenous leader Raoni Metuktire dies in Brazil",
+        "url": "https://www.theguardian.com/world/2026/dec/14/indigenous-leader-raoni-metuktire-dies-brazil",
+        "published_date": "2026-12-14"
+      },
+      "vis": "H",
+      "level": 1
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 3,
+      "col": 7,
+      "answer": "ALHELOU",
+      "clue": "Yousef whose documentary on Gaza had its screening cancellation apologized for.",
+      "topic": "entertainment",
+      "source": {
+        "title": "Campaigners welcome UK charity’s apology over cancelled screening of Gaza film",
+        "url": "https://www.theguardian.com/film/2026/dec/14/charity-apology-cancelled-screening-the-phoenix-of-gaza-documentary-midlands-arts-centre",
+        "published_date": "2026-12-14"
+      },
+      "vis": "B",
+      "level": 1
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 3,
+      "col": 9,
+      "answer": "VASSEUR",
+      "clue": "Fred who resigned as Ferrari's Formula One team principal.",
+      "topic": "sports",
+      "source": {
+        "title": "Ferrari team principal Fred Vasseur resigns after season of driver clashes",
+        "url": "https://www.theguardian.com/sport/2026/dec/14/ferrari-team-principal-fred-vasseur-steps-down",
+        "published_date": "2026-12-14"
+      },
+      "vis": "H",
+      "level": 1
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 6,
+      "col": 6,
+      "answer": "ZEUS",
+      "clue": "Train-loving cat that made headlines for traveling alone to London.",
+      "topic": "other",
+      "source": {
+        "title": "The pet I’ll never forget: Zeus the train-loving cat, who travelled 37 miles to London alone",
+        "url": "https://www.theguardian.com/lifeandstyle/2026/dec/14/the-pet-ill-never-forget-zeus-the-train-loving-cat-who-travelled-37-miles-to-london-alone",
+        "published_date": "2026-12-14"
+      },
+      "vis": "H",
+      "level": 1
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 8,
+      "col": 1,
+      "answer": "PANDORO",
+      "clue": "Italian cake used in a festive marzipan and fig pudding recipe.",
+      "topic": "other",
+      "source": {
+        "title": "Georgina Hayden’s recipe for fig, marzipan and pandoro pudding",
+        "url": "https://www.theguardian.com/food/2026/dec/14/fig-marzipan-pandoro-pudding-recipe-georgina-hayden",
+        "published_date": "2026-12-14"
+      },
+      "vis": "H",
+      "level": 1
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "JAKIROVIC"
+        },
+        {
+          "word": "1D",
+          "guess": "JOHAR"
+        },
+        {
+          "word": "3D",
+          "guess": "RAONI"
+        },
+        {
+          "word": "5D",
+          "guess": "VASSEUR"
+        },
+        {
+          "word": "6A",
+          "guess": "ZEUS"
+        },
+        {
+          "word": "7A",
+          "guess": "PANDORO"
+        },
+        {
+          "word": "2D",
+          "guess": "KNIGHTON"
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "JOHAR"
+        },
+        {
+          "word": "3D",
+          "guess": "RAONI"
+        },
+        {
+          "word": "4D",
+          "guess": "ALHELOU"
+        },
+        {
+          "word": "5D",
+          "guess": "VASSEUR"
+        },
+        {
+          "word": "6A",
+          "guess": "ZEUS"
+        },
+        {
+          "word": "7A",
+          "guess": "PANDORO"
+        },
+        {
+          "word": "1A",
+          "guess": ""
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "JOHAR"
+        },
+        {
+          "word": "2D",
+          "guess": "KNIGHTON"
+        },
+        {
+          "word": "3D",
+          "guess": "RAONI"
+        },
+        {
+          "word": "5D",
+          "guess": "VASSEUR"
+        },
+        {
+          "word": "6A",
+          "guess": "ZEUS"
+        },
+        {
+          "word": "7A",
+          "guess": "PANDORO"
+        },
+        {
+          "word": "1A",
+          "guess": "JAKIROVIC"
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    }
+  ],
+  "created_by": "crossword-engine (c) 2027 Daniil Bezmelnitsev"
+}
