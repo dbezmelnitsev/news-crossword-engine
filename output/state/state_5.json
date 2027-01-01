@@ -1,0 +1,70 @@
+{
+  "version": 5,
+  "policy": {
+    "topic_mix": {
+      "sports": 2,
+      "entertainment": 3,
+      "current_affairs": 2,
+      "other": 1
+    },
+    "lessons": [
+      "Increase entertainment entry count to 3 to ensure entertainment_fan hits the 5-6 target.",
+      "Avoid extremely obscure body-only names in 'other' topics that no solver can guess.",
+      "Ensure domain-specific body clues (1|B|1 or 1|B|2) use recognizable targets so non-domain readers still have a baseline chance with standard headline context.",
+      "Maintain Level 1 or clear Level 2 clues for main news stories to prevent current_affairs_fan from falling below 5.",
+      "Avoid answers appearing in headlines (1|H) across non-domain topics unless needed to rescue a struggling persona.",
+      "Prevent early give-ups by ensuring entertainment clues avoid highly specialized non-mainstream body facts."
+    ],
+    "generation_notes": "Shift mix to 3 entertainment, 2 sports, 2 current affairs, and 1 general topic. Focus on well-known proper nouns in body text rather than hyper-niche figures to keep solve rates around 5-6 across all personas."
+  },
+  "model": {
+    "0|H|1": [
+      32.0,
+      3.0
+    ],
+    "0|H|2": [
+      8.0,
+      4.0
+    ],
+    "0|H|3": [
+      1.0,
+      1.0
+    ],
+    "0|B|1": [
+      10.0,
+      10.0
+    ],
+    "0|B|2": [
+      11.0,
+      15.0
+    ],
+    "0|B|3": [
+      1.0,
+      3.0
+    ],
+    "1|H|1": [
+      10.0,
+      1.0
+    ],
+    "1|H|2": [
+      3.0,
+      1.0
+    ],
+    "1|H|3": [
+      1.0,
+      1.0
+    ],
+    "1|B|1": [
+      9.0,
+      2.0
+    ],
+    "1|B|2": [
+      11.0,
+      1.0
+    ],
+    "1|B|3": [
+      1.0,
+      1.0
+    ]
+  }
+}

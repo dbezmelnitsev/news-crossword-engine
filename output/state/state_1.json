@@ -1,0 +1,68 @@
+{
+  "version": 1,
+  "policy": {
+    "topic_mix": {
+      "sports": 2,
+      "entertainment": 2,
+      "current_affairs": 2,
+      "other": 2
+    },
+    "lessons": [
+      "Avoid level 1 clues for answers featured in headlines as non-domain solvers guess them easily.",
+      "Use level 2 clues for niche names in specialized sports and current affairs stories.",
+      "Ensure 'other' category clues use level 2 or body-only answers to avoid universal solves.",
+      "Keep clues obscure enough that cross-domain solvers rely heavily on intersecting letters."
+    ],
+    "generation_notes": "Increase overall clue difficulty from level 1 to level 2 for general news and sports to bring solve counts down closer to 5-6 target range. Avoid putting exact obscure surname answers directly in prominent headline text unless using level 2/3 clues."
+  },
+  "model": {
+    "0|H|1": [
+      13.0,
+      1.0
+    ],
+    "0|H|2": [
+      1.0,
+      1.0
+    ],
+    "0|H|3": [
+      1.0,
+      1.0
+    ],
+    "0|B|1": [
+      2.0,
+      4.0
+    ],
+    "0|B|2": [
+      2.0,
+      2.0
+    ],
+    "0|B|3": [
+      1.0,
+      1.0
+    ],
+    "1|H|1": [
+      4.0,
+      1.0
+    ],
+    "1|H|2": [
+      1.0,
+      1.0
+    ],
+    "1|H|3": [
+      1.0,
+      1.0
+    ],
+    "1|B|1": [
+      3.0,
+      1.0
+    ],
+    "1|B|2": [
+      2.0,
+      1.0
+    ],
+    "1|B|3": [
+      1.0,
+      1.0
+    ]
+  }
+}

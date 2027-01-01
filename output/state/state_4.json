@@ -1,0 +1,69 @@
+{
+  "version": 4,
+  "policy": {
+    "topic_mix": {
+      "sports": 2,
+      "entertainment": 2,
+      "current_affairs": 2,
+      "other": 2
+    },
+    "lessons": [
+      "Avoid answers that appear directly in headlines to keep headline readers from getting easy guarantees across topics.",
+      "Use Level 2 or Level 3 clues for non-domain topics to lower the overall solve count toward the 5-6 range.",
+      "Avoid first-name vs last-name ambiguities (e.g., BILLIE vs EILISH) where solvers write plausible wrong answers.",
+      "Keep current affairs clues slightly more subtle so current_affairs_fan does not sweep 7+ words.",
+      "Ensure domain readers still get 5-6 solves by giving their domain text solid Level 2 clues."
+    ],
+    "generation_notes": "Shift away from headline-present answers (0|B focus instead of 1|H) to prevent universal 100% solve rates on cross-domain clues. Elevate clue level from Level 1 to Level 2 for 'other' and current affairs entries to bring current_affairs_fan down to 5 or 6."
+  },
+  "model": {
+    "0|H|1": [
+      30.0,
+      1.0
+    ],
+    "0|H|2": [
+      8.0,
+      4.0
+    ],
+    "0|H|3": [
+      1.0,
+      1.0
+    ],
+    "0|B|1": [
+      8.0,
+      8.0
+    ],
+    "0|B|2": [
+      10.0,
+      8.0
+    ],
+    "0|B|3": [
+      1.0,
+      3.0
+    ],
+    "1|H|1": [
+      8.0,
+      1.0
+    ],
+    "1|H|2": [
+      3.0,
+      1.0
+    ],
+    "1|H|3": [
+      1.0,
+      1.0
+    ],
+    "1|B|1": [
+      7.0,
+      2.0
+    ],
+    "1|B|2": [
+      9.0,
+      1.0
+    ],
+    "1|B|3": [
+      1.0,
+      1.0
+    ]
+  }
+}

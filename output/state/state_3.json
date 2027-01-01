@@ -1,0 +1,69 @@
+{
+  "version": 3,
+  "policy": {
+    "topic_mix": {
+      "sports": 2,
+      "entertainment": 2,
+      "current_affairs": 2,
+      "other": 2
+    },
+    "lessons": [
+      "Avoid obscure proper nouns in the 'other' category that no solver can guess without full body text access.",
+      "Use Level 1 or standard Level 2 clues for domain words so domain readers guarantee early solves and build confidence.",
+      "Avoid using iconic, ultra-famous pop-culture or sports terms (e.g., ASLAN, SEMIS) that non-domain readers instantly solve from headlines.",
+      "Ensure headline-based clues for non-domain words provide sufficient context rather than obscure hyper-specific trivia.",
+      "Balance difficulty so sports and entertainment solvers get at least 5 solves before hitting consecutive miss thresholds."
+    ],
+    "generation_notes": "Select recognizable entities for current affairs and sports to prevent early give-ups. Moderate the crossover appeal of entertainment clues to keep them within the target 5-6 solve range."
+  },
+  "model": {
+    "0|H|1": [
+      20.0,
+      1.0
+    ],
+    "0|H|2": [
+      8.0,
+      4.0
+    ],
+    "0|H|3": [
+      1.0,
+      1.0
+    ],
+    "0|B|1": [
+      4.0,
+      4.0
+    ],
+    "0|B|2": [
+      10.0,
+      8.0
+    ],
+    "0|B|3": [
+      1.0,
+      3.0
+    ],
+    "1|H|1": [
+      6.0,
+      1.0
+    ],
+    "1|H|2": [
+      3.0,
+      1.0
+    ],
+    "1|H|3": [
+      1.0,
+      1.0
+    ],
+    "1|B|1": [
+      4.0,
+      1.0
+    ],
+    "1|B|2": [
+      9.0,
+      1.0
+    ],
+    "1|B|3": [
+      1.0,
+      1.0
+    ]
+  }
+}
