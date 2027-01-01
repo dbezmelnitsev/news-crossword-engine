@@ -1,0 +1,21 @@
+Copyright (c) 2027 Daniil Bezmelnitsev. All rights reserved.
+
+This software, its source code, prompts, documentation and generated puzzles
+("the Work") are the exclusive property of Daniil Bezmelnitsev.
+
+Permission is granted to dubdub (GoDubDub) and its hiring team only to view,
+download and run the Work for the sole purpose of evaluating the author's job
+application for the AI Engineer (Intern - Content Engine) role.
+
+No other permission is granted. Without the author's prior written consent you
+may not copy, modify, merge, publish, distribute, sublicense, sell, use in
+production, use to train machine learning models, or create derivative works
+of the Work, in whole or in part.
+
+News articles used as input belong to their publishers and are not part of the
+Work. check_puzzle.py was provided by dubdub with the assignment and is
+included unchanged.
+
+THE WORK IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND.
+
+Contact: dbezmelnicev8@gmail.com
