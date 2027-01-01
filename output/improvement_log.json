@@ -1,0 +1,525 @@
+[
+  {
+    "round": 1,
+    "news_date": "2026-12-14",
+    "solved": {
+      "sports_fan": 7,
+      "entertainment_fan": 6,
+      "current_affairs_fan": 7
+    },
+    "in_band": 1,
+    "distance_from_band": 2,
+    "expected_before_play": {
+      "sports_fan": 4.0,
+      "entertainment_fan": 4.0,
+      "current_affairs_fan": 4.0
+    },
+    "words": [
+      {
+        "id": "1A",
+        "answer": "JAKIROVIC",
+        "topic": "sports",
+        "in_headline": false,
+        "clue_level": 2
+      },
+      {
+        "id": "1D",
+        "answer": "JOHAR",
+        "topic": "entertainment",
+        "in_headline": true,
+        "clue_level": 1
+      },
+      {
+        "id": "2D",
+        "answer": "KNIGHTON",
+        "topic": "current_affairs",
+        "in_headline": false,
+        "clue_level": 1
+      },
+      {
+        "id": "3D",
+        "answer": "RAONI",
+        "topic": "current_affairs",
+        "in_headline": true,
+        "clue_level": 1
+      },
+      {
+        "id": "4D",
+        "answer": "ALHELOU",
+        "topic": "entertainment",
+        "in_headline": false,
+        "clue_level": 1
+      },
+      {
+        "id": "5D",
+        "answer": "VASSEUR",
+        "topic": "sports",
+        "in_headline": true,
+        "clue_level": 1
+      },
+      {
+        "id": "6A",
+        "answer": "ZEUS",
+        "topic": "other",
+        "in_headline": true,
+        "clue_level": 1
+      },
+      {
+        "id": "7A",
+        "answer": "PANDORO",
+        "topic": "other",
+        "in_headline": true,
+        "clue_level": 1
+      }
+    ],
+    "diagnosis": "The puzzle was overall too easy, with sports_fan and current_affairs_fan solving 7 out of 8, and entertainment_fan solving 6. Headline-based clues level 1 were far too easily guessed across personas, even out-of-domain. We need to raise clue difficulty and rely slightly less on answers featured directly in headlines for 'other' topics.",
+    "policy_changes": [
+      "Raised base clue level target from 1 to 2 across multiple items.",
+      "Shifted focus to using body text details for 'other' and off-domain items to prevent easy headline matching."
+    ],
+    "topic_mix": {
+      "before": {
+        "sports": 2,
+        "entertainment": 2,
+        "current_affairs": 2,
+        "other": 2
+      },
+      "after": {
+        "sports": 2,
+        "entertainment": 2,
+        "current_affairs": 2,
+        "other": 2
+      }
+    },
+    "lessons_now": [
+      "Avoid level 1 clues for answers featured in headlines as non-domain solvers guess them easily.",
+      "Use level 2 clues for niche names in specialized sports and current affairs stories.",
+      "Ensure 'other' category clues use level 2 or body-only answers to avoid universal solves.",
+      "Keep clues obscure enough that cross-domain solvers rely heavily on intersecting letters."
+    ],
+    "model_shifts": [
+      "p(solve | other topic, answer in headline, clue level 1) 0.50 -> 0.93 (n=12)",
+      "p(solve | other topic, answer in body only, clue level 1) 0.50 -> 0.33 (n=4)",
+      "p(solve | own topic, answer in headline, clue level 1) 0.50 -> 0.80 (n=3)",
+      "p(solve | own topic, answer in body only, clue level 1) 0.50 -> 0.75 (n=2)",
+      "p(solve | own topic, answer in body only, clue level 2) 0.50 -> 0.67 (n=1)"
+    ]
+  },
+  {
+    "round": 2,
+    "news_date": "2026-12-15",
+    "solved": {
+      "sports_fan": 7,
+      "entertainment_fan": 7,
+      "current_affairs_fan": 8
+    },
+    "in_band": 0,
+    "distance_from_band": 4,
+    "expected_before_play": {
+      "sports_fan": 5.28,
+      "entertainment_fan": 5.45,
+      "current_affairs_fan": 5.29
+    },
+    "words": [
+      {
+        "id": "1A",
+        "answer": "GREEN",
+        "topic": "entertainment",
+        "in_headline": false,
+        "clue_level": 2
+      },
+      {
+        "id": "2D",
+        "answer": "EKITIKE",
+        "topic": "sports",
+        "in_headline": false,
+        "clue_level": 1
+      },
+      {
+        "id": "3D",
+        "answer": "DIALLO",
+        "topic": "sports",
+        "in_headline": true,
+        "clue_level": 1
+      },
+      {
+        "id": "4D",
+        "answer": "PELICOT",
+        "topic": "other",
+        "in_headline": true,
+        "clue_level": 2
+      },
+      {
+        "id": "5A",
+        "answer": "PERRINS",
+        "topic": "other",
+        "in_headline": true,
+        "clue_level": 1
+      },
+      {
+        "id": "6D",
+        "answer": "SHEDEUR",
+        "topic": "sports",
+        "in_headline": true,
+        "clue_level": 1
+      },
+      {
+        "id": "7A",
+        "answer": "LAPID",
+        "topic": "current_affairs",
+        "in_headline": false,
+        "clue_level": 2
+      },
+      {
+        "id": "8A",
+        "answer": "TATUM",
+        "topic": "entertainment",
+        "in_headline": false,
+        "clue_level": 2
+      }
+    ],
+    "diagnosis": "All three personas solved too many words (7, 7, 8 vs target 5-6). Level 1 clues and answers in headlines allowed cross-domain personas to easily guess words across the board. To reduce solves to the target range, we must eliminate Level 1 clues entirely and ensure more answers come from article bodies rather than headlines.",
+    "policy_changes": [
+      "Eliminated Level 1 clues in favor of Level 2/3 clues across all categories.",
+      "Increased reliance on body-only facts rather than headline prominent names to reduce cross-domain easy guesses."
+    ],
+    "topic_mix": {
+      "before": {
+        "sports": 2,
+        "entertainment": 2,
+        "current_affairs": 2,
+        "other": 2
+      },
+      "after": {
+        "sports": 2,
+        "entertainment": 2,
+        "current_affairs": 2,
+        "other": 2
+      }
+    },
+    "lessons_now": [
+      "Never use Level 1 clues; always use Level 2 or Level 3 difficulty to limit cross-domain solves.",
+      "Prefer body-only answers over headline answers for non-domain words.",
+      "For headline answers, restrict clues strictly to Level 2 or Level 3.",
+      "Avoid well-known celebrity or player names (e.g., TATUM) that cross over easily without domain reading.",
+      "Target 2-3 misses per persona by tightening definition specifics in non-domain clues."
+    ],
+    "model_shifts": [
+      "p(solve | other topic, answer in headline, clue level 2) 0.50 -> 0.80 (n=3)",
+      "p(solve | other topic, answer in body only, clue level 1) 0.33 -> 0.50 (n=6)",
+      "p(solve | other topic, answer in body only, clue level 2) 0.50 -> 0.60 (n=8)",
+      "p(solve | own topic, answer in body only, clue level 2) 0.67 -> 0.83 (n=4)"
+    ]
+  },
+  {
+    "round": 3,
+    "news_date": "2026-12-16",
+    "solved": {
+      "sports_fan": 4,
+      "entertainment_fan": 4,
+      "current_affairs_fan": 6
+    },
+    "in_band": 1,
+    "distance_from_band": 2,
+    "expected_before_play": {
+      "sports_fan": 5.23,
+      "entertainment_fan": 5.23,
+      "current_affairs_fan": 5.77
+    },
+    "words": [
+      {
+        "id": "1A",
+        "answer": "MITCHLEY",
+        "topic": "other",
+        "in_headline": true,
+        "clue_level": 2
+      },
+      {
+        "id": "2D",
+        "answer": "EISENKOT",
+        "topic": "current_affairs",
+        "in_headline": false,
+        "clue_level": 2
+      },
+      {
+        "id": "3D",
+        "answer": "FLEMING",
+        "topic": "sports",
+        "in_headline": false,
+        "clue_level": 2
+      },
+      {
+        "id": "4A",
+        "answer": "ROGERS",
+        "topic": "current_affairs",
+        "in_headline": false,
+        "clue_level": 2
+      },
+      {
+        "id": "5A",
+        "answer": "ASLAN",
+        "topic": "entertainment",
+        "in_headline": true,
+        "clue_level": 2
+      },
+      {
+        "id": "6D",
+        "answer": "SEMIS",
+        "topic": "sports",
+        "in_headline": true,
+        "clue_level": 2
+      },
+      {
+        "id": "7A",
+        "answer": "CAMERON",
+        "topic": "other",
+        "in_headline": false,
+        "clue_level": 3
+      },
+      {
+        "id": "8A",
+        "answer": "GATISS",
+        "topic": "entertainment",
+        "in_headline": false,
+        "clue_level": 2
+      }
+    ],
+    "diagnosis": "Sports and entertainment fans gave up early with only 4 solves because too many non-domain words were completely obscure (MITCHLEY, EISENKOT, ROGERS, CAMERON), causing consecutive misses. Meanwhile, cross-domain answers like FLEMING, ASLAN, SEMIS, and GATISS were too accessible across all personas. We need to calibrate clues so non-domain words are moderately guessable with letter patterns rather than impossible brick walls.",
+    "policy_changes": [
+      "Replaced obscure niche names (MITCHLEY, CAMERON) with slightly more accessible general interest terms.",
+      "Tuned clue levels on crossover sports and entertainment terms to prevent 100% solve rates across all personas."
+    ],
+    "topic_mix": {
+      "before": {
+        "sports": 2,
+        "entertainment": 2,
+        "current_affairs": 2,
+        "other": 2
+      },
+      "after": {
+        "sports": 2,
+        "entertainment": 2,
+        "current_affairs": 2,
+        "other": 2
+      }
+    },
+    "lessons_now": [
+      "Avoid obscure proper nouns in the 'other' category that no solver can guess without full body text access.",
+      "Use Level 1 or standard Level 2 clues for domain words so domain readers guarantee early solves and build confidence.",
+      "Avoid using iconic, ultra-famous pop-culture or sports terms (e.g., ASLAN, SEMIS) that non-domain readers instantly solve from headlines.",
+      "Ensure headline-based clues for non-domain words provide sufficient context rather than obscure hyper-specific trivia.",
+      "Balance difficulty so sports and entertainment solvers get at least 5 solves before hitting consecutive miss thresholds."
+    ],
+    "model_shifts": [
+      "p(solve | other topic, answer in headline, clue level 2) 0.80 -> 0.67 (n=10)",
+      "p(solve | other topic, answer in body only, clue level 3) 0.50 -> 0.25 (n=2)",
+      "p(solve | own topic, answer in headline, clue level 2) 0.50 -> 0.75 (n=2)"
+    ]
+  },
+  {
+    "round": 4,
+    "news_date": "2026-12-17",
+    "solved": {
+      "sports_fan": 6,
+      "entertainment_fan": 6,
+      "current_affairs_fan": 7
+    },
+    "in_band": 2,
+    "distance_from_band": 1,
+    "expected_before_play": {
+      "sports_fan": 5.92,
+      "entertainment_fan": 6.11,
+      "current_affairs_fan": 6.41
+    },
+    "words": [
+      {
+        "id": "1A",
+        "answer": "EILISH",
+        "topic": "entertainment",
+        "in_headline": false,
+        "clue_level": 1
+      },
+      {
+        "id": "2D",
+        "answer": "LUTNICK",
+        "topic": "current_affairs",
+        "in_headline": false,
+        "clue_level": 1
+      },
+      {
+        "id": "3D",
+        "answer": "SIMAKAN",
+        "topic": "sports",
+        "in_headline": true,
+        "clue_level": 1
+      },
+      {
+        "id": "4D",
+        "answer": "NORTJE",
+        "topic": "sports",
+        "in_headline": false,
+        "clue_level": 1
+      },
+      {
+        "id": "5D",
+        "answer": "BRENNER",
+        "topic": "current_affairs",
+        "in_headline": false,
+        "clue_level": 1
+      },
+      {
+        "id": "6A",
+        "answer": "MARSEILLE",
+        "topic": "other",
+        "in_headline": true,
+        "clue_level": 1
+      },
+      {
+        "id": "7A",
+        "answer": "JACKSON",
+        "topic": "other",
+        "in_headline": true,
+        "clue_level": 1
+      },
+      {
+        "id": "8A",
+        "answer": "WENGER",
+        "topic": "sports",
+        "in_headline": true,
+        "clue_level": 1
+      }
+    ],
+    "diagnosis": "All three personas solved at least 6 words, with current_affairs_fan reaching 7, which exceeds the upper target bound of 6. The high success rate was driven by answers appearing in headlines combined with Level 1 clues across multiple entries. Additionally, EILISH caused a predictable error (solvers guessing 'BILLIE'), while general news clues allowed almost everyone to solve nearly everything.",
+    "policy_changes": [
+      "Discouraged answer_in_headline=true to prevent non-domain solvers from easily getting 6-7 solves.",
+      "Increased clue difficulty target to Level 2 for cross-domain and current affairs words to moderate current_affairs_fan's score."
+    ],
+    "topic_mix": {
+      "before": {
+        "sports": 2,
+        "entertainment": 2,
+        "current_affairs": 2,
+        "other": 2
+      },
+      "after": {
+        "sports": 2,
+        "entertainment": 2,
+        "current_affairs": 2,
+        "other": 2
+      }
+    },
+    "lessons_now": [
+      "Avoid answers that appear directly in headlines to keep headline readers from getting easy guarantees across topics.",
+      "Use Level 2 or Level 3 clues for non-domain topics to lower the overall solve count toward the 5-6 range.",
+      "Avoid first-name vs last-name ambiguities (e.g., BILLIE vs EILISH) where solvers write plausible wrong answers.",
+      "Keep current affairs clues slightly more subtle so current_affairs_fan does not sweep 7+ words.",
+      "Ensure domain readers still get 5-6 solves by giving their domain text solid Level 2 clues."
+    ],
+    "model_shifts": []
+  },
+  {
+    "round": 5,
+    "news_date": "2026-12-18",
+    "solved": {
+      "sports_fan": 5,
+      "entertainment_fan": 2,
+      "current_affairs_fan": 4
+    },
+    "in_band": 1,
+    "distance_from_band": 4,
+    "expected_before_play": {
+      "sports_fan": 5.63,
+      "entertainment_fan": 5.08,
+      "current_affairs_fan": 5.85
+    },
+    "words": [
+      {
+        "id": "1D",
+        "answer": "GABRIEL",
+        "topic": "sports",
+        "in_headline": false,
+        "clue_level": 1
+      },
+      {
+        "id": "2A",
+        "answer": "BAVUMA",
+        "topic": "sports",
+        "in_headline": false,
+        "clue_level": 1
+      },
+      {
+        "id": "2D",
+        "answer": "BUJOLD",
+        "topic": "entertainment",
+        "in_headline": true,
+        "clue_level": 1
+      },
+      {
+        "id": "3D",
+        "answer": "MCCAIN",
+        "topic": "other",
+        "in_headline": false,
+        "clue_level": 2
+      },
+      {
+        "id": "4D",
+        "answer": "NANDA",
+        "topic": "current_affairs",
+        "in_headline": false,
+        "clue_level": 2
+      },
+      {
+        "id": "5D",
+        "answer": "BAKER",
+        "topic": "sports",
+        "in_headline": true,
+        "clue_level": 1
+      },
+      {
+        "id": "6A",
+        "answer": "KENDALL",
+        "topic": "current_affairs",
+        "in_headline": false,
+        "clue_level": 2
+      },
+      {
+        "id": "7A",
+        "answer": "BARBIERI",
+        "topic": "other",
+        "in_headline": false,
+        "clue_level": 2
+      }
+    ],
+    "diagnosis": "Entertainment fan underperformed severely (2 solves) and gave up early, while current affairs fan also missed the target (4 solves). The reliance on obscure 'other' topics (MCCAIN, BARBIERI) and niche technical topics (NANDA) created too many unanswerable clues for cross-domain solvers.",
+    "policy_changes": [
+      "Increased entertainment topic allocation from 2 to 3 to help entertainment_fan reach 5-6 solves.",
+      "Reduced 'other' topic entries from 2 to 1 due to high miss rates on obscure subjects.",
+      "Softened Level 2 body clues for current affairs and entertainment to ensure domain fans reach the 5-solve threshold."
+    ],
+    "topic_mix": {
+      "before": {
+        "sports": 2,
+        "entertainment": 2,
+        "current_affairs": 2,
+        "other": 2
+      },
+      "after": {
+        "sports": 2,
+        "entertainment": 3,
+        "current_affairs": 2,
+        "other": 1
+      }
+    },
+    "lessons_now": [
+      "Increase entertainment entry count to 3 to ensure entertainment_fan hits the 5-6 target.",
+      "Avoid extremely obscure body-only names in 'other' topics that no solver can guess.",
+      "Ensure domain-specific body clues (1|B|1 or 1|B|2) use recognizable targets so non-domain readers still have a baseline chance with standard headline context.",
+      "Maintain Level 1 or clear Level 2 clues for main news stories to prevent current_affairs_fan from falling below 5.",
+      "Avoid answers appearing in headlines (1|H) across non-domain topics unless needed to rescue a struggling persona.",
+      "Prevent early give-ups by ensuring entertainment clues avoid highly specialized non-mainstream body facts."
+    ],
+    "model_shifts": [
+      "p(solve | other topic, answer in body only, clue level 2) 0.56 -> 0.42 (n=24)"
+    ]
+  }
+]

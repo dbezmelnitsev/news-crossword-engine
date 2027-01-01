@@ -1,0 +1,95 @@
+
+ROUND 1/5  news of 2026-12-14
+    [llm] creator uses gemini-flash-latest
+    [llm] gemini-flash-latest: 429, retrying
+    [llm] gemini-flash-latest: quota exhausted, trying the next model
+    [llm] creator switches model gemini-flash-latest -> gemini-3.8-flash
+    [llm] gemini-3.8-flash: 429, retrying
+    [llm] gemini-3.8-flash: quota exhausted, trying the next model
+    [llm] creator switches model gemini-3.8-flash -> gemini-3.6-flash
+  puzzle round-1 (2026-12-14): 27 candidates, 313 layouts, expected {'sports_fan': 4.0, 'entertainment_fan': 4.0, 'current_affairs_fan': 4.0}
+    [llm] player uses gemini-flash-lite-latest
+    sports_fan: solved 7/8
+    entertainment_fan: solved 6/8
+    current_affairs_fan: solved 7/8
+  learned: The puzzle was overall too easy, with sports_fan and current_affairs_fan solving 7 out of 8, and entertainment_fan solving 6. Headline-based clues level 1 were 
+
+ROUND 2/5  news of 2026-12-15
+  puzzle round-2 (2026-12-15): 29 candidates, 189 layouts, expected {'sports_fan': 5.28, 'entertainment_fan': 5.45, 'current_affairs_fan': 5.29}
+    sports_fan: solved 7/8
+    entertainment_fan: solved 7/8
+    current_affairs_fan: solved 8/8
+    [llm] gemini-3.6-flash: 503, retrying
+  learned: All three personas solved too many words (7, 7, 8 vs target 5-6). Level 1 clues and answers in headlines allowed cross-domain personas to easily guess words acr
+
+ROUND 3/5  news of 2026-12-16
+  puzzle round-3 (2026-12-16): 69 candidates, 932 layouts, expected {'sports_fan': 5.23, 'entertainment_fan': 5.23, 'current_affairs_fan': 5.77}
+    sports_fan: solved 4/8 (gave up)
+    [llm] gemini-flash-lite-latest: 503, retrying
+    entertainment_fan: solved 4/8 (gave up)
+    current_affairs_fan: solved 6/8
+  learned: Sports and entertainment fans gave up early with only 4 solves because too many non-domain words were completely obscure (MITCHLEY, EISENKOT, ROGERS, CAMERON), 
+
+ROUND 4/5  news of 2026-12-17
+  puzzle round-4 (2026-12-17): 27 candidates, 289 layouts, expected {'sports_fan': 5.92, 'entertainment_fan': 6.11, 'current_affairs_fan': 6.41}
+    sports_fan: solved 6/8
+    entertainment_fan: solved 6/8
+    current_affairs_fan: solved 7/8
+  learned: All three personas solved at least 6 words, with current_affairs_fan reaching 7, which exceeds the upper target bound of 6. The high success rate was driven by 
+
+ROUND 5/5  news of 2026-12-18
+    [llm] gemini-3.6-flash: 503, retrying
+  puzzle round-5 (2026-12-18): 24 candidates, 23 layouts, expected {'sports_fan': 5.63, 'entertainment_fan': 5.08, 'current_affairs_fan': 5.85}
+    sports_fan: solved 5/8
+    entertainment_fan: solved 2/8 (gave up)
+    current_affairs_fan: solved 4/8
+    [llm] gemini-3.6-flash: 503, retrying
+  learned: Entertainment fan underperformed severely (2 solves) and gave up early, while current affairs fan also missed the target (4 solves). The reliance on obscure 'ot
+
+FINAL RUN with the learned creator
+  puzzle final-1 (2026-12-29): 27 candidates, 459 layouts, expected {'sports_fan': 5.79, 'entertainment_fan': 5.65, 'current_affairs_fan': 5.15}
+    sports_fan: solved 7/8
+    entertainment_fan: solved 6/8
+    current_affairs_fan: solved 5/8
+  puzzle final-2 (2026-12-30): 27 candidates, 1054 layouts, expected {'sports_fan': 5.32, 'entertainment_fan': 5.55, 'current_affairs_fan': 5.41}
+    sports_fan: solved 7/8
+    entertainment_fan: solved 6/8
+    current_affairs_fan: solved 6/8
+  puzzle final-3 (2026-12-31): 26 candidates, 320 layouts, expected {'sports_fan': 5.58, 'entertainment_fan': 5.64, 'current_affairs_fan': 5.58}
+    [llm] gemini-flash-lite-latest: 503, retrying
+    [llm] gemini-flash-lite-latest: 503, retrying
+    sports_fan: solved 6/8
+    [llm] gemini-flash-lite-latest: 503, retrying
+    entertainment_fan: solved 6/8
+    current_affairs_fan: solved 7/8
+
+FINAL RUN with the baseline creator
+    [llm] gemini-3.6-flash: 503, retrying
+  puzzle final-1 (2026-12-29): 30 candidates, 418 layouts, expected {'sports_fan': 4.0, 'entertainment_fan': 4.0, 'current_affairs_fan': 4.0}
+    sports_fan: solved 4/8 (gave up)
+    [llm] gemini-flash-lite-latest: 503, retrying
+    entertainment_fan: solved 4/8 (gave up)
+    current_affairs_fan: solved 3/8
+  puzzle final-2 (2026-12-30): 26 candidates, 350 layouts, expected {'sports_fan': 4.0, 'entertainment_fan': 4.0, 'current_affairs_fan': 4.0}
+    sports_fan: solved 6/8
+    entertainment_fan: solved 6/8
+    [llm] gemini-flash-lite-latest: 503, retrying
+    current_affairs_fan: solved 7/8
+    [llm] gemini-3.6-flash: 429, retrying
+    [llm] gemini-3.6-flash: 503, retrying
+    [llm] gemini-3.6-flash: quota exhausted, trying the next model
+    [llm] creator switches model gemini-3.6-flash -> gemini-3.5-flash
+    [llm] gemini-3.5-flash: 429, retrying
+    [llm] gemini-3.5-flash: quota exhausted, trying the next model
+    [llm] creator switches model gemini-3.5-flash -> gemini-2.5-flash
+    [llm] gemini-2.5-flash can't serve this request (404), trying the next model
+    [llm] creator switches model gemini-2.5-flash -> gemini-flash-lite-latest
+    [llm] gemini-flash-lite-latest: 503, retrying
+  puzzle final-3 (2026-12-31): 18 candidates, 145 layouts, expected {'sports_fan': 4.0, 'entertainment_fan': 4.0, 'current_affairs_fan': 4.0}
+    sports_fan: solved 5/8 (gave up)
+    entertainment_fan: solved 5/8
+    current_affairs_fan: solved 7/8
+Models: creator=gemini-flash-lite-latest, player=gemini-flash-lite-latest
+
+Done. LLM calls: 81, tokens in/out: 1553007/36578
+Results are in C:\Users\bezme\Desktop\crossword-engine\output

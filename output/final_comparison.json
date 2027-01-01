@@ -1,0 +1,36 @@
+{
+  "learned": {
+    "2026-12-29": {
+      "sports_fan": 7,
+      "entertainment_fan": 6,
+      "current_affairs_fan": 5
+    },
+    "2026-12-30": {
+      "sports_fan": 7,
+      "entertainment_fan": 6,
+      "current_affairs_fan": 6
+    },
+    "2026-12-31": {
+      "sports_fan": 6,
+      "entertainment_fan": 6,
+      "current_affairs_fan": 7
+    }
+  },
+  "baseline": {
+    "2026-12-29": {
+      "sports_fan": 4,
+      "entertainment_fan": 4,
+      "current_affairs_fan": 3
+    },
+    "2026-12-30": {
+      "sports_fan": 6,
+      "entertainment_fan": 6,
+      "current_affairs_fan": 7
+    },
+    "2026-12-31": {
+      "sports_fan": 5,
+      "entertainment_fan": 5,
+      "current_affairs_fan": 7
+    }
+  }
+}
